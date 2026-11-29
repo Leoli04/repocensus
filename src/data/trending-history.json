@@ -2625,6 +2625,7 @@
         "FlashML-org/FreeVideo",
         "superdesigndev/treg",
         "p-e-w/heretic",
+        "samuelgursky/davinci-resolve-mcp",
         "phone-harness/phone-harness",
         "odoo/odoo",
         "agentscope-ai/agentscope",
@@ -2640,7 +2641,6 @@
         "babygoton/WorkDaddy",
         "DietrichGebert/ponytail",
         "openai/codex-plugin-cc",
-        "HaD0Yun/CozyClay",
         "jquery/jquery"
       ],
       "daily:typescript": [
