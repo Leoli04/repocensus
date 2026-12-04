@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:52:14.497Z",
+  "generated_at": "2026-12-04T20:36:08.206Z",
   "repos": [
     {
       "full_name": "vuejs/core",
@@ -10,9 +10,60 @@
       "html_url": "https://github.com/vuejs/core",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
       "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-      "stars": 55269,
-      "pushed_at": "2026-12-03T09:31:57Z",
+      "stars": 55292,
+      "pushed_at": "2026-12-04T07:51:43Z",
       "releases": [
+        {
+          "tag_name": "v3.6.0-rc.18",
+          "name": "v3.6.0-rc.18",
+          "body": "For stable releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/main/CHANGELOG.md) for details.\nFor pre-releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/minor/CHANGELOG.md) of the `minor` branch.",
+          "published_at": "2026-12-04T07:55:46Z",
+          "html_url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+          "prerelease": true,
+          "is_new": true,
+          "contributors": [
+            {
+              "login": "yyx990803",
+              "avatar_url": "https://avatars.githubusercontent.com/u/499550?v=4",
+              "html_url": "https://github.com/yyx990803"
+            },
+            {
+              "login": "dependabot-preview[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/2141?v=4",
+              "html_url": "https://github.com/apps/dependabot-preview"
+            },
+            {
+              "login": "renovate[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/2740?v=4",
+              "html_url": "https://github.com/apps/renovate"
+            },
+            {
+              "login": "edison1105",
+              "avatar_url": "https://avatars.githubusercontent.com/u/3705199?v=4",
+              "html_url": "https://github.com/edison1105"
+            },
+            {
+              "login": "sxzz",
+              "avatar_url": "https://avatars.githubusercontent.com/u/6481596?v=4",
+              "html_url": "https://github.com/sxzz"
+            },
+            {
+              "login": "HcySunYang",
+              "avatar_url": "https://avatars.githubusercontent.com/u/14146560?v=4",
+              "html_url": "https://github.com/HcySunYang"
+            },
+            {
+              "login": "dependabot[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+              "html_url": "https://github.com/apps/dependabot"
+            },
+            {
+              "login": "pikax",
+              "avatar_url": "https://avatars.githubusercontent.com/u/4620458?v=4",
+              "html_url": "https://github.com/pikax"
+            }
+          ]
+        },
         {
           "tag_name": "v3.5.47",
           "name": "v3.5.47",
@@ -20,7 +71,7 @@
           "published_at": "2026-12-03T07:08:42Z",
           "html_url": "https://github.com/vuejs/core/releases/tag/v3.5.47",
           "prerelease": false,
-          "is_new": true,
+          "is_new": false,
           "contributors": [
             {
               "login": "yyx990803",
@@ -471,57 +522,6 @@
               "html_url": "https://github.com/pikax"
             }
           ]
-        },
-        {
-          "tag_name": "v3.5.44",
-          "name": "v3.5.44",
-          "body": "For stable releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/main/CHANGELOG.md) for details.\nFor pre-releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/minor/CHANGELOG.md) of the `minor` branch.",
-          "published_at": "2026-10-13T07:43:25Z",
-          "html_url": "https://github.com/vuejs/core/releases/tag/v3.5.44",
-          "prerelease": false,
-          "is_new": false,
-          "contributors": [
-            {
-              "login": "yyx990803",
-              "avatar_url": "https://avatars.githubusercontent.com/u/499550?v=4",
-              "html_url": "https://github.com/yyx990803"
-            },
-            {
-              "login": "dependabot-preview[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/2141?v=4",
-              "html_url": "https://github.com/apps/dependabot-preview"
-            },
-            {
-              "login": "renovate[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/2740?v=4",
-              "html_url": "https://github.com/apps/renovate"
-            },
-            {
-              "login": "edison1105",
-              "avatar_url": "https://avatars.githubusercontent.com/u/3705199?v=4",
-              "html_url": "https://github.com/edison1105"
-            },
-            {
-              "login": "sxzz",
-              "avatar_url": "https://avatars.githubusercontent.com/u/6481596?v=4",
-              "html_url": "https://github.com/sxzz"
-            },
-            {
-              "login": "HcySunYang",
-              "avatar_url": "https://avatars.githubusercontent.com/u/14146560?v=4",
-              "html_url": "https://github.com/HcySunYang"
-            },
-            {
-              "login": "dependabot[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
-              "html_url": "https://github.com/apps/dependabot"
-            },
-            {
-              "login": "pikax",
-              "avatar_url": "https://avatars.githubusercontent.com/u/4620458?v=4",
-              "html_url": "https://github.com/pikax"
-            }
-          ]
         }
       ]
     },
@@ -534,8 +534,8 @@
       "html_url": "https://github.com/langgenius/dify",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162367,
-      "pushed_at": "2026-12-03T14:12:00Z",
+      "stars": 162427,
+      "pushed_at": "2026-12-04T15:01:17Z",
       "releases": [
         {
           "tag_name": "1.20.0",
@@ -1058,9 +1058,60 @@
       "html_url": "https://github.com/microsoft/TypeScript",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 111987,
-      "pushed_at": "2026-12-03T05:02:37Z",
+      "stars": 111996,
+      "pushed_at": "2026-12-04T19:39:02Z",
       "releases": [
+        {
+          "tag_name": "v7.1-rc",
+          "name": "TypeScript 7.1.1 RC",
+          "body": "Downloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.1-rc).",
+          "published_at": "2026-12-04T18:25:42Z",
+          "html_url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc",
+          "prerelease": true,
+          "is_new": true,
+          "contributors": [
+            {
+              "login": "ahejlsberg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/4226954?v=4",
+              "html_url": "https://github.com/ahejlsberg"
+            },
+            {
+              "login": "sheetalkamat",
+              "avatar_url": "https://avatars.githubusercontent.com/u/8052792?v=4",
+              "html_url": "https://github.com/sheetalkamat"
+            },
+            {
+              "login": "DanielRosenwasser",
+              "avatar_url": "https://avatars.githubusercontent.com/u/972891?v=4",
+              "html_url": "https://github.com/DanielRosenwasser"
+            },
+            {
+              "login": "sandersn",
+              "avatar_url": "https://avatars.githubusercontent.com/u/293473?v=4",
+              "html_url": "https://github.com/sandersn"
+            },
+            {
+              "login": "mhegazy",
+              "avatar_url": "https://avatars.githubusercontent.com/u/8000722?v=4",
+              "html_url": "https://github.com/mhegazy"
+            },
+            {
+              "login": "rbuckton",
+              "avatar_url": "https://avatars.githubusercontent.com/u/3902892?v=4",
+              "html_url": "https://github.com/rbuckton"
+            },
+            {
+              "login": "weswigham",
+              "avatar_url": "https://avatars.githubusercontent.com/u/2932786?v=4",
+              "html_url": "https://github.com/weswigham"
+            },
+            {
+              "login": "jakebailey",
+              "avatar_url": "https://avatars.githubusercontent.com/u/5341706?v=4",
+              "html_url": "https://github.com/jakebailey"
+            }
+          ]
+        },
         {
           "tag_name": "vscode-typescript/v1.0.2",
           "name": "vscode-typescript/v1.0.2",
@@ -1425,57 +1476,6 @@
           "published_at": "2026-02-18T18:11:46Z",
           "html_url": "https://github.com/microsoft/TypeScript/releases/tag/v6.0-beta",
           "prerelease": true,
-          "is_new": false,
-          "contributors": [
-            {
-              "login": "ahejlsberg",
-              "avatar_url": "https://avatars.githubusercontent.com/u/4226954?v=4",
-              "html_url": "https://github.com/ahejlsberg"
-            },
-            {
-              "login": "sheetalkamat",
-              "avatar_url": "https://avatars.githubusercontent.com/u/8052792?v=4",
-              "html_url": "https://github.com/sheetalkamat"
-            },
-            {
-              "login": "DanielRosenwasser",
-              "avatar_url": "https://avatars.githubusercontent.com/u/972891?v=4",
-              "html_url": "https://github.com/DanielRosenwasser"
-            },
-            {
-              "login": "sandersn",
-              "avatar_url": "https://avatars.githubusercontent.com/u/293473?v=4",
-              "html_url": "https://github.com/sandersn"
-            },
-            {
-              "login": "mhegazy",
-              "avatar_url": "https://avatars.githubusercontent.com/u/8000722?v=4",
-              "html_url": "https://github.com/mhegazy"
-            },
-            {
-              "login": "rbuckton",
-              "avatar_url": "https://avatars.githubusercontent.com/u/3902892?v=4",
-              "html_url": "https://github.com/rbuckton"
-            },
-            {
-              "login": "weswigham",
-              "avatar_url": "https://avatars.githubusercontent.com/u/2932786?v=4",
-              "html_url": "https://github.com/weswigham"
-            },
-            {
-              "login": "jakebailey",
-              "avatar_url": "https://avatars.githubusercontent.com/u/5341706?v=4",
-              "html_url": "https://github.com/jakebailey"
-            }
-          ]
-        },
-        {
-          "tag_name": "v5.9.2",
-          "name": "TypeScript 5.9",
-          "body": "Note: this tag was recreated to point at the correct commit. The npm package contained the correct content.\r\n\r\nFor release notes, check out the [release announcement](https://devblogs.microsoft.com/typescript/announcing-typescript-5-9/)\r\n\r\n* [fixed issues query for Typescript 5.9.0 (Beta)](https://github.com/Microsoft/TypeScript/issues?utf8=%E2%9C%93&q=milestone%3A%22TypeScript+5.9.0%22+is%3Aclosed+).\r\n* [fixed issues query for Typescript 5.9.1 (RC)](https://github.com/Microsoft/TypeScript/issues?utf8=%E2%9C%93&q=milestone%3A%22TypeScript+5.9.1%22+is%3Aclosed+).\r\n* *No specific changes for TypeScript 5.9.2 (Stable)*\r\n\r\n\r\nDownloads are available on:\r\n* [npm](https://www.npmjs.com/package/typescript)",
-          "published_at": "2025-10-01T20:37:10Z",
-          "html_url": "https://github.com/microsoft/TypeScript/releases/tag/v5.9.2",
-          "prerelease": false,
           "is_new": false,
           "contributors": [
             {
