@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:39:26.628Z",
+  "generated_at": "2026-12-12T05:38:35.882Z",
   "repos": [
     {
       "full_name": "vuejs/core",
@@ -10,9 +10,60 @@
       "html_url": "https://github.com/vuejs/core",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
       "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-      "stars": 55224,
-      "pushed_at": "2026-12-11T04:43:07Z",
+      "stars": 55154,
+      "pushed_at": "2026-12-12T04:18:25Z",
       "releases": [
+        {
+          "tag_name": "v3.6.0-rc.19",
+          "name": "v3.6.0-rc.19",
+          "body": "For stable releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/main/CHANGELOG.md) for details.\nFor pre-releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/minor/CHANGELOG.md) of the `minor` branch.",
+          "published_at": "2026-12-11T08:36:36Z",
+          "html_url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
+          "prerelease": true,
+          "is_new": true,
+          "contributors": [
+            {
+              "login": "yyx990803",
+              "avatar_url": "https://avatars.githubusercontent.com/u/499550?v=4",
+              "html_url": "https://github.com/yyx990803"
+            },
+            {
+              "login": "dependabot-preview[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/2141?v=4",
+              "html_url": "https://github.com/apps/dependabot-preview"
+            },
+            {
+              "login": "renovate[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/2740?v=4",
+              "html_url": "https://github.com/apps/renovate"
+            },
+            {
+              "login": "edison1105",
+              "avatar_url": "https://avatars.githubusercontent.com/u/3705199?v=4",
+              "html_url": "https://github.com/edison1105"
+            },
+            {
+              "login": "sxzz",
+              "avatar_url": "https://avatars.githubusercontent.com/u/6481596?v=4",
+              "html_url": "https://github.com/sxzz"
+            },
+            {
+              "login": "HcySunYang",
+              "avatar_url": "https://avatars.githubusercontent.com/u/14146560?v=4",
+              "html_url": "https://github.com/HcySunYang"
+            },
+            {
+              "login": "dependabot[bot]",
+              "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+              "html_url": "https://github.com/apps/dependabot"
+            },
+            {
+              "login": "pikax",
+              "avatar_url": "https://avatars.githubusercontent.com/u/4620458?v=4",
+              "html_url": "https://github.com/pikax"
+            }
+          ]
+        },
         {
           "tag_name": "v3.6.0-rc.18",
           "name": "v3.6.0-rc.18",
@@ -471,57 +522,6 @@
               "html_url": "https://github.com/pikax"
             }
           ]
-        },
-        {
-          "tag_name": "v3.6.0-rc.12",
-          "name": "v3.6.0-rc.12",
-          "body": "For stable releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/main/CHANGELOG.md) for details.\nFor pre-releases, please refer to [CHANGELOG.md](https://github.com/vuejs/core/blob/minor/CHANGELOG.md) of the `minor` branch.",
-          "published_at": "2026-10-16T07:57:42Z",
-          "html_url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.12",
-          "prerelease": true,
-          "is_new": false,
-          "contributors": [
-            {
-              "login": "yyx990803",
-              "avatar_url": "https://avatars.githubusercontent.com/u/499550?v=4",
-              "html_url": "https://github.com/yyx990803"
-            },
-            {
-              "login": "dependabot-preview[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/2141?v=4",
-              "html_url": "https://github.com/apps/dependabot-preview"
-            },
-            {
-              "login": "renovate[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/2740?v=4",
-              "html_url": "https://github.com/apps/renovate"
-            },
-            {
-              "login": "edison1105",
-              "avatar_url": "https://avatars.githubusercontent.com/u/3705199?v=4",
-              "html_url": "https://github.com/edison1105"
-            },
-            {
-              "login": "sxzz",
-              "avatar_url": "https://avatars.githubusercontent.com/u/6481596?v=4",
-              "html_url": "https://github.com/sxzz"
-            },
-            {
-              "login": "HcySunYang",
-              "avatar_url": "https://avatars.githubusercontent.com/u/14146560?v=4",
-              "html_url": "https://github.com/HcySunYang"
-            },
-            {
-              "login": "dependabot[bot]",
-              "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
-              "html_url": "https://github.com/apps/dependabot"
-            },
-            {
-              "login": "pikax",
-              "avatar_url": "https://avatars.githubusercontent.com/u/4620458?v=4",
-              "html_url": "https://github.com/pikax"
-            }
-          ]
         }
       ]
     },
@@ -534,9 +534,60 @@
       "html_url": "https://github.com/langgenius/dify",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162813,
-      "pushed_at": "2026-12-11T05:38:29Z",
+      "stars": 162878,
+      "pushed_at": "2026-12-12T05:33:47Z",
       "releases": [
+        {
+          "tag_name": "1.21.0",
+          "name": "v1.21.0",
+          "body": "**Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.\n\n\n[Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)\n\n<h2 id=\"breaking-changes\">Breaking Changes</h2>\n\n> [!WARNING]\n> Review these breaking changes before upgrading to **1.21.0**.\n>\n> * **Fail-closed Agent control-plane authentication (`DIFY_AGENT_API_TOKEN`):** Protected `dify-agent` routes (`/runs*`, `/execution-bindings*`, `/home-snapshots*`, `/execution-bindings/files/*`, `/internal/e2b/usage/collect`) now reject requests with HTTP `503` when `DIFY_AGE",
+          "published_at": "2026-12-11T07:49:12Z",
+          "html_url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+          "prerelease": false,
+          "is_new": true,
+          "contributors": [
+            {
+              "login": "lyzno1",
+              "avatar_url": "https://avatars.githubusercontent.com/u/92089059?v=4",
+              "html_url": "https://github.com/lyzno1"
+            },
+            {
+              "login": "hyoban",
+              "avatar_url": "https://avatars.githubusercontent.com/u/38493346?v=4",
+              "html_url": "https://github.com/hyoban"
+            },
+            {
+              "login": "asukaminato0721",
+              "avatar_url": "https://avatars.githubusercontent.com/u/30024051?v=4",
+              "html_url": "https://github.com/asukaminato0721"
+            },
+            {
+              "login": "laipz8200",
+              "avatar_url": "https://avatars.githubusercontent.com/u/16485841?v=4",
+              "html_url": "https://github.com/laipz8200"
+            },
+            {
+              "login": "iamjoel",
+              "avatar_url": "https://avatars.githubusercontent.com/u/2120155?v=4",
+              "html_url": "https://github.com/iamjoel"
+            },
+            {
+              "login": "hjlarry",
+              "avatar_url": "https://avatars.githubusercontent.com/u/25834719?v=4",
+              "html_url": "https://github.com/hjlarry"
+            },
+            {
+              "login": "takatost",
+              "avatar_url": "https://avatars.githubusercontent.com/u/5485478?v=4",
+              "html_url": "https://github.com/takatost"
+            },
+            {
+              "login": "JohnJyong",
+              "avatar_url": "https://avatars.githubusercontent.com/u/76649700?v=4",
+              "html_url": "https://github.com/JohnJyong"
+            }
+          ]
+        },
         {
           "tag_name": "1.20.0",
           "name": "v1.20.0",
@@ -995,57 +1046,6 @@
               "html_url": "https://github.com/JohnJyong"
             }
           ]
-        },
-        {
-          "tag_name": "1.14.2",
-          "name": "v1.14.2 - Security fixes, agent groundwork, workflow reliability, and deployment updates",
-          "body": "## 🚀 What's New in v1.14.2?\r\n\r\nv1.14.2 is a patch release focused on security hardening, workflow and knowledge reliability, observability fixes, agent groundwork, and deployment/runtime tuning after v1.14.1.\r\n\r\n### 🔐 Security and administration\r\n\r\n- **Tenant-scoped sensitive endpoints** — strengthened tenant isolation for app trace-config endpoints and FilePreview text extraction. Thanks @xr843 in [#35793](https://github.com/langgenius/dify/pull/35793) and [#35797](https://github.com/langgenius/dify/pull/35797).\r\n- **Tool credential safety** — restricted default builtin tool credential updates to workspace admins and owners, and cleaned stale tenant tool credentials during `reset-encrypt-key-pair`. Thanks @NeatGuyCoding and @xr843 in [#36264](https://github.com/langgenius/dify/pull/36264) and [#35843](https://github.com/langgenius/dify/pull/35843).\r\n\r\n### 🧩 Workflow, HITL, and app runtime\r\n\r\n- **Workflow execution reliability** — restored tracing after HITL workflow resume, improved workflow run callback tracking, reduced message-update database roundtrips, fixed memory fetches outside Flask context, and closed base64 file lookup sessions correctly. Thanks @Blackoutta, @CodingO",
-          "published_at": "2026-05-19T05:34:25Z",
-          "html_url": "https://github.com/langgenius/dify/releases/tag/1.14.2",
-          "prerelease": false,
-          "is_new": false,
-          "contributors": [
-            {
-              "login": "lyzno1",
-              "avatar_url": "https://avatars.githubusercontent.com/u/92089059?v=4",
-              "html_url": "https://github.com/lyzno1"
-            },
-            {
-              "login": "hyoban",
-              "avatar_url": "https://avatars.githubusercontent.com/u/38493346?v=4",
-              "html_url": "https://github.com/hyoban"
-            },
-            {
-              "login": "asukaminato0721",
-              "avatar_url": "https://avatars.githubusercontent.com/u/30024051?v=4",
-              "html_url": "https://github.com/asukaminato0721"
-            },
-            {
-              "login": "laipz8200",
-              "avatar_url": "https://avatars.githubusercontent.com/u/16485841?v=4",
-              "html_url": "https://github.com/laipz8200"
-            },
-            {
-              "login": "iamjoel",
-              "avatar_url": "https://avatars.githubusercontent.com/u/2120155?v=4",
-              "html_url": "https://github.com/iamjoel"
-            },
-            {
-              "login": "hjlarry",
-              "avatar_url": "https://avatars.githubusercontent.com/u/25834719?v=4",
-              "html_url": "https://github.com/hjlarry"
-            },
-            {
-              "login": "takatost",
-              "avatar_url": "https://avatars.githubusercontent.com/u/5485478?v=4",
-              "html_url": "https://github.com/takatost"
-            },
-            {
-              "login": "JohnJyong",
-              "avatar_url": "https://avatars.githubusercontent.com/u/76649700?v=4",
-              "html_url": "https://github.com/JohnJyong"
-            }
-          ]
         }
       ]
     },
@@ -1058,8 +1058,8 @@
       "html_url": "https://github.com/microsoft/TypeScript",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 112048,
-      "pushed_at": "2026-12-11T00:57:35Z",
+      "stars": 112045,
+      "pushed_at": "2026-12-11T23:55:20Z",
       "releases": [
         {
           "tag_name": "v7.1-rc",
