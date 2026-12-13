@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:38:35.882Z",
+  "generated_at": "2026-12-13T04:11:20.170Z",
   "repos": [
     {
       "full_name": "vuejs/core",
@@ -11,7 +11,7 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/6128107?v=4",
       "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
       "stars": 55154,
-      "pushed_at": "2026-12-12T04:18:25Z",
+      "pushed_at": "2026-12-13T03:56:58Z",
       "releases": [
         {
           "tag_name": "v3.6.0-rc.19",
@@ -20,7 +20,7 @@
           "published_at": "2026-12-11T08:36:36Z",
           "html_url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
           "prerelease": true,
-          "is_new": true,
+          "is_new": false,
           "contributors": [
             {
               "login": "yyx990803",
@@ -534,8 +534,8 @@
       "html_url": "https://github.com/langgenius/dify",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162878,
-      "pushed_at": "2026-12-12T05:33:47Z",
+      "stars": 162933,
+      "pushed_at": "2026-12-13T03:57:57Z",
       "releases": [
         {
           "tag_name": "1.21.0",
@@ -544,7 +544,7 @@
           "published_at": "2026-12-11T07:49:12Z",
           "html_url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
           "prerelease": false,
-          "is_new": true,
+          "is_new": false,
           "contributors": [
             {
               "login": "lyzno1",
@@ -1058,8 +1058,8 @@
       "html_url": "https://github.com/microsoft/TypeScript",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-      "stars": 112045,
-      "pushed_at": "2026-12-11T23:55:20Z",
+      "stars": 112041,
+      "pushed_at": "2026-12-12T23:07:11Z",
       "releases": [
         {
           "tag_name": "v7.1-rc",
